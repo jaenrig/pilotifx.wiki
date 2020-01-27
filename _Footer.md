@@ -1,3 +1,0 @@
-This image is hosted in the wiki repository, under the imgs folder:
-
-![donquijote](imgs/donquijote_rocinante.jpg)
